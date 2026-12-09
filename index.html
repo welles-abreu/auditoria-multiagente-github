@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auditoria Multiagêntica &amp; Catálogo GitHub — Welles Matias de Abreu</title>
+  <meta name="description" content="Portal público da auditoria multiagêntica nos 19 repositórios GitHub de Welles Matias de Abreu, com infográfico interativo, documentação agents.md e links diretos para todos os projetos." />
+  <link rel="canonical" href="https://welles-abreu.github.io/auditoria-multiagente-github/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Auditoria Multiagêntica &amp; Catálogo GitHub — Welles Matias de Abreu" />
+  <meta property="og:description" content="Veja como 10 subagentes em paralelo auditaram, melhoraram e publicaram os 19 projetos públicos do GitHub, com lista completa de links e infográfico." />
+  <meta property="og:url" content="https://welles-abreu.github.io/auditoria-multiagente-github/" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html"
+         data-tip-title="Portal do Projeto"
+         data-tip="Página inicial que reúne o resumo da auditoria multiagêntica e os links de todos os 19 projetos públicos no GitHub.">
+        <span>Auditoria Multiagêntica • GitHub</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-pill active" href="./index.html"
+           data-tip-title="Início &amp; Catálogo"
+           data-tip="Visão geral do projeto e lista interativa com os 19 repositórios e suas páginas públicas.">
+          Início &amp; Projetos
+        </a>
+        <a class="nav-pill" href="./infografico.html"
+           data-tip-title="Infográfico Interativo"
+           data-tip="Abre o infográfico visual etapa por etapa explicando o funcionamento dos 10 subagentes e o Antes vs. Depois.">
+          Infográfico
+        </a>
+        <a class="nav-pill" href="https://github.com/welles-abreu/auditoria-multiagente-github/blob/main/agents.md"
+           target="_blank" rel="noopener noreferrer"
+           data-tip-title="Documento agents.md"
+           data-tip="Especificação técnica completa da arquitetura multiagêntica (Coordenador, 5 Auditores e 5 Implementadores).">
+          agents.md
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Hero -->
+    <section class="card">
+      <span class="hero-badge"
+            data-tip-title="Selo do Projeto"
+            data-tip="Indica que este portal documenta uma operação coordenada por múltiplos agentes de IA especializados em boas práticas de software.">
+        Projeto Multiagêntico • Passe o mouse nos elementos para ver explicações
+      </span>
+      <h1>Auditoria, Melhoria e Publicação do Ecossistema GitHub</h1>
+      <p>
+        Este site documenta a avaliação profunda e as melhorias aplicadas em <strong>todos os 19 repositórios públicos</strong> de Welles Matias de Abreu no GitHub — cobrindo segurança, LGPD, acessibilidade (WCAG), SEO, qualidade de código, workflows e governança.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./infografico.html"
+           data-tip-title="Abrir Infográfico Interativo"
+           data-tip="Acesse o infográfico visual para entender cada uma das 5 etapas do processo e como os 10 subagentes trabalharam em paralelo.">
+          Ver Infográfico Etapa por Etapa
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/welles-abreu/auditoria-multiagente-github/blob/main/agents.md"
+           target="_blank" rel="noopener noreferrer"
+           data-tip-title="Arquitetura dos Agentes"
+           data-tip="Leia o arquivo agents.md no GitHub com os papéis, regras de segurança e entregas de cada subagente.">
+          Ler agents.md no GitHub
+        </a>
+        <a class="btn btn-secondary" href="https://welles-abreu.github.io/"
+           target="_blank" rel="noopener noreferrer"
+           data-tip-title="Portfólio Principal"
+           data-tip="Abre a página pública profissional e acadêmica principal de Welles Matias de Abreu.">
+          Portal Principal (welles-abreu.github.io)
+        </a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="19 Repositórios Públicos"
+             data-tip="Total de repositórios públicos auditados, padronizados com LICENSE (MIT), .gitignore, README.md e enviados para origin/main.">
+          <div class="kpi-num">19</div>
+          <div class="kpi-label">Repositórios Atualizados</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="17 Páginas Públicas"
+             data-tip="Projetos com GitHub Pages ativo que receberam melhorias de SEO, OpenGraph, favicon, acessibilidade e segurança.">
+          <div class="kpi-num">17</div>
+          <div class="kpi-label">Páginas GitHub Pages</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="10 Subagentes em Paralelo"
+             data-tip="5 subagentes auditores (somente leitura) na Onda 1 + 5 subagentes implementadores (edição isolada por cluster) na Onda 2.">
+          <div class="kpi-num">10</div>
+          <div class="kpi-label">Subagentes Especializados</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="100% Publicado"
+             data-tip="Todos os commits foram enviados ao GitHub e os metadados (15 homepageUrl e 6 descrições) foram atualizados via gh CLI.">
+          <div class="kpi-num">100%</div>
+          <div class="kpi-label">Sincronizado no GitHub</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Completo dos 19 Projetos -->
+    <section class="card" aria-labelledby="catalogo-title">
+      <h2 id="catalogo-title"
+          data-tip-title="Catálogo Completo"
+          data-tip="Lista oficial de todos os 19 repositórios públicos de welles-abreu, com busca por nome e filtro por área temática.">
+        Todos os 19 Projetos Públicos no GitHub
+      </h2>
+      <p>Use a busca ou os filtros por grupo para encontrar rapidamente qualquer repositório ou abrir sua página pública.</p>
+
+      <div class="filter-bar">
+        <input id="searchInput" class="search-input" type="search"
+               placeholder="Buscar projeto por nome ou descrição..."
+               aria-label="Buscar projeto por nome ou descrição"
+               data-tip-title="Campo de Busca"
+               data-tip="Digite qualquer palavra-chave (ex: MIDR, bateria, SIOP, curador) para filtrar os 19 projetos em tempo real." />
+        <div class="chip-group" role="group" aria-label="Filtrar por cluster">
+          <button type="button" class="chip active" data-cluster="all"
+                  data-tip-title="Mostrar Todos"
+                  data-tip="Exibe todos os 19 repositórios públicos sem filtro de categoria.">Todos (19)</button>
+          <button type="button" class="chip" data-cluster="Portais & GovOrc"
+                  data-tip-title="Cluster A — Portais &amp; GovOrc"
+                  data-tip="Portais centrais, observatório cidadão, ECO-SOF e alterações orçamentárias (5 projetos).">Portais &amp; GovOrc (5)</button>
+          <button type="button" class="chip" data-cluster="MIDR & Hídricos"
+                  data-tip-title="Cluster B — MIDR &amp; Hídricos"
+                  data-tip="Painéis setoriais, recursos hídricos, Operação Carro-Pipa, PLOA 2027 e governança MIDR (6 projetos).">MIDR &amp; Hídricos (6)</button>
+          <button type="button" class="chip" data-cluster="Bateria & Esporte"
+                  data-tip-title="Cluster C — Bateria &amp; Esporte"
+                  data-tip="Portal e treinadores interativos de bateria e portal educativo de Trap Americano (6 projetos).">Bateria &amp; Esporte (6)</button>
+          <button type="button" class="chip" data-cluster="Curadores IA"
+                  data-tip-title="Cluster D — Curadores IA"
+                  data-tip="Robôs automatizados em Python + Gemini + GitHub Actions para curadoria de conteúdo (2 projetos).">Curadores IA (2)</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div data-tip-title="Autoria e Licença"
+           data-tip="Projeto organizado por Welles Matias de Abreu sob licença aberta MIT (uso livre com atribuição).">
+        Autor: <strong>Welles Matias de Abreu</strong> • Licença MIT (2026)
+      </div>
+      <div data-tip-title="Privacidade e LGPD"
+           data-tip="Site estático sem cookies de rastreamento, sem coleta de dados pessoais e com links externos protegidos por rel=noopener noreferrer.">
+        Conformidade LGPD • Sem coleta de dados pessoais •
+        <a href="https://github.com/welles-abreu/auditoria-multiagente-github" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const PROJECTS = [
+      {
+        name: "welles-abreu.github.io",
+        cluster: "Portais & GovOrc",
+        desc: "Página pública profissional e acadêmica de Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa.",
+        repo: "https://github.com/welles-abreu/welles-abreu.github.io",
+        pages: "https://welles-abreu.github.io/",
+        tip: "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
+      },
+      {
+        name: "portal-governanca-orcamentaria",
+        cluster: "Portais & GovOrc",
+        desc: "Portal de Governança Orçamentária com curadoria científica diária automática e catálogo de painéis.",
+        repo: "https://github.com/welles-abreu/portal-governanca-orcamentaria",
+        pages: "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
+        tip: "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+      },
+      {
+        name: "observatorio-orcamento-cidadao",
+        cluster: "Portais & GovOrc",
+        desc: "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal e relatórios diários.",
+        repo: "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+        pages: "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+        tip: "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+      },
+      {
+        name: "eco-sof-premio-sof",
+        cluster: "Portais & GovOrc",
+        desc: "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
+        repo: "https://github.com/welles-abreu/eco-sof-premio-sof",
+        pages: "https://welles-abreu.github.io/eco-sof-premio-sof/",
+        tip: "Recebeu index.html na raiz para evitar 404 no GitHub Pages, links offline relativos e workflow de CI."
+      },
+      {
+        name: "00sx_2026_Alteracoes",
+        cluster: "Portais & GovOrc",
+        desc: "Painel interativo de alterações orçamentárias (LOA 2026 — SIOP/SIAFI) com busca e ordenação acessível.",
+        repo: "https://github.com/welles-abreu/00sx_2026_Alteracoes",
+        pages: "https://welles-abreu.github.io/00sx_2026_Alteracoes/",
+        tip: "Tabela interativa aprimorada com ordenação por teclado, rótulos ARIA, foco visível e descrição no GitHub."
+      },
+      {
+        name: "painel-ana-fonte1016",
+        cluster: "MIDR & Hídricos",
+        desc: "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel e Dados Abertos.",
+        repo: "https://github.com/welles-abreu/painel-ana-fonte1016",
+        pages: "https://welles-abreu.github.io/painel-ana-fonte1016/",
+        tip: "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
+      },
+      {
+        name: "painel-cfurh-fonte1066",
+        cluster: "MIDR & Hídricos",
+        desc: "Painel interativo, auditoria de 10 anos, relatório PDF e dados abertos sobre a Fonte 1066 e CFURH.",
+        repo: "https://github.com/welles-abreu/painel-cfurh-fonte1066",
+        pages: "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
+        tip: "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
+      },
+      {
+        name: "painel-irrigacao-midr-2026",
+        cluster: "MIDR & Hídricos",
+        desc: "Painel público do orçamento de Irrigação (Subfunção 607 - LOA 2026 / MIDR) e Art. 42 do ADCT.",
+        repo: "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
+        pages: "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+        tip: "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
+      },
+      {
+        name: "operacao-carro-pipa-transicao-hidrica",
+        cluster: "MIDR & Hídricos",
+        desc: "Diagnóstico georreferenciado (2016–2026) e plano de transição hídrica para a Operação Carro-Pipa.",
+        repo: "https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica",
+        pages: "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
+        tip: "Adicionado escape HTML esc(), liberação de memória URL.revokeObjectURL na exportação CSV e SEO completo."
+      },
+      {
+        name: "midr-relatorio-setorial-ploa2027",
+        cluster: "MIDR & Hídricos",
+        desc: "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR).",
+        repo: "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
+        pages: "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
+        tip: "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
+      },
+      {
+        name: "midr-governanca-apresentacao",
+        cluster: "MIDR & Hídricos",
+        desc: "Apresentação interativa para o Comitê de Governança — MIDR / DIORF.",
+        repo: "https://github.com/welles-abreu/midr-governanca-apresentacao",
+        pages: "https://welles-abreu.github.io/midr-governanca-apresentacao/",
+        tip: "Corrigido aria-hidden em modais/drawers, removido user-select: none global e criado README.md."
+      },
+      {
+        name: "portal-bateria-iniciantes",
+        cluster: "Bateria & Esporte",
+        desc: "Portal de aprendizagem para iniciantes em bateria integrado aos treinadores interativos do GitHub.",
+        repo: "https://github.com/welles-abreu/portal-bateria-iniciantes",
+        pages: "https://welles-abreu.github.io/portal-bateria-iniciantes/",
+        tip: "Hub de bateria; recebeu atribuição autoral, link de volta ao portfólio, LGPD, robots.txt e sitemap.xml."
+      },
+      {
+        name: "epic-drum-trainer",
+        cluster: "Bateria & Esporte",
+        desc: "Treinador interativo de bateria com metrônomo, síntese Web Audio e integração com YouTube.",
+        repo: "https://github.com/welles-abreu/epic-drum-trainer",
+        pages: "https://welles-abreu.github.io/epic-drum-trainer/",
+        tip: "Substituído script dev por Tailwind público, corrigido XSS em loadYoutubeVideo() e criado README.md."
+      },
+      {
+        name: "BateriaRock",
+        cluster: "Bateria & Esporte",
+        desc: "Treinador interativo de levadas e grooves de bateria rock com visualização de partitura e áudio.",
+        repo: "https://github.com/welles-abreu/BateriaRock",
+        pages: "https://welles-abreu.github.io/BateriaRock/",
+        tip: "Pads SVG agora são acessíveis via teclado (Enter/Espaço), com bridge i18n seguro e rodapé de retorno."
+      },
+      {
+        name: "BateriaRudimentos",
+        cluster: "Bateria & Esporte",
+        desc: "Guia interativo dos 100 rudimentos de bateria com reprodutor de áudio Web Audio API e BPM.",
+        repo: "https://github.com/welles-abreu/BateriaRudimentos",
+        pages: "https://welles-abreu.github.io/BateriaRudimentos/",
+        tip: "Removido bloqueio de seleção de texto, corrigido bridge i18n e adicionados SEO, favicon e README.md."
+      },
+      {
+        name: "BateriaViradas",
+        cluster: "Bateria & Esporte",
+        desc: "Laboratório interativo de viradas (fills) de bateria com metrônomo visual e sintetizador Web Audio.",
+        repo: "https://github.com/welles-abreu/BateriaViradas",
+        pages: "https://welles-abreu.github.io/BateriaViradas/",
+        tip: "Peças SVG da bateria tornadas navegáveis por teclado com aria-label e ponte i18n sanitizada."
+      },
+      {
+        name: "pedana-brasil-trap-americano",
+        cluster: "Bateria & Esporte",
+        desc: "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes e conformidade LGPD.",
+        repo: "https://github.com/welles-abreu/pedana-brasil-trap-americano",
+        pages: "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
+        tip: "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
+      },
+      {
+        name: "3-curador-resumos-semanais-especificos",
+        cluster: "Curadores IA",
+        desc: "Agente automatizado (Python + Gemini + GitHub Actions) para curadoria semanal e publicação no LinkedIn.",
+        repo: "https://github.com/welles-abreu/3-curador-resumos-semanais-especificos",
+        pages: null,
+        tip: "Bot sem página web; corrigida divergência de nomes de histórico, e-mail movido para Secrets e logging estruturado."
+      },
+      {
+        name: "4-curador-govorc-organizacao-public",
+        cluster: "Curadores IA",
+        desc: "Curador automatizado multiagente (Python + Gemini + Pydantic) sobre governança e organização.",
+        repo: "https://github.com/welles-abreu/4-curador-govorc-organizacao-public",
+        pages: null,
+        tip: "Bot sem página web; removida tag placeholder SEU_LINK_AQUI, e-mail movido para Secrets e try/except adicionado."
+      }
+    ];
+
+    const grid = document.getElementById("projectsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const chips = document.querySelectorAll(".chip");
+    let activeCluster = "all";
+
+    function createEl(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text !== undefined) el.textContent = text;
+      return el;
+    }
+
+    function renderProjects() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = PROJECTS.filter(p => {
+        const matchCluster = activeCluster === "all" || p.cluster === activeCluster;
+        const matchQuery = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cluster.toLowerCase().includes(q);
+        return matchCluster && matchQuery;
+      });
+
+      grid.replaceChildren();
+      if (filtered.length === 0) {
+        const empty = createEl("p", "", "Nenhum projeto encontrado para esse filtro.");
+        grid.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach(p => {
+        const card = createEl("article", "project-card");
+        card.setAttribute("data-tip-title", p.name);
+        card.setAttribute("data-tip", p.tip);
+
+        const top = createEl("div");
+        const tag = createEl("span", "cluster-tag", p.cluster);
+        const title = createEl("h3", "", p.name);
+        title.style.marginTop = "0.45rem";
+        const desc = createEl("p", "", p.desc);
+        desc.style.fontSize = "0.85rem";
+        desc.style.marginBottom = "0";
+        top.append(tag, title, desc);
+
+        const links = createEl("div", "project-links");
+        const repoLink = createEl("a", "link-sm", "Repositório GitHub");
+        repoLink.href = p.repo;
+        repoLink.target = "_blank";
+        repoLink.rel = "noopener noreferrer";
+        repoLink.setAttribute("data-tip-title", "Código-fonte no GitHub");
+        repoLink.setAttribute("data-tip", "Abre o repositório " + p.name + " com código, README, LICENSE e histórico de commits.");
+        links.appendChild(repoLink);
+
+        if (p.pages) {
+          const pagesLink = createEl("a", "link-sm pages", "Abrir Página Pública");
+          pagesLink.href = p.pages;
+          pagesLink.target = "_blank";
+          pagesLink.rel = "noopener noreferrer";
+          pagesLink.setAttribute("data-tip-title", "Site Público (GitHub Pages)");
+          pagesLink.setAttribute("data-tip", "Abre a página web publicada de " + p.name + " diretamente no navegador.");
+          links.appendChild(pagesLink);
+        } else {
+          const botTag = createEl("span", "link-sm", "Automação Actions (sem site)");
+          botTag.setAttribute("data-tip-title", "Projeto Backend/Bot");
+          botTag.setAttribute("data-tip", "Este repositório executa rotinas Python automatizadas via GitHub Actions e não possui página web.");
+          links.appendChild(botTag);
+        }
+
+        card.append(top, links);
+        grid.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", renderProjects);
+    chips.forEach(chip => {
+      chip.addEventListener("click", () => {
+        activeCluster = chip.getAttribute("data-cluster");
+        chips.forEach(c => c.classList.toggle("active", c === chip));
+        renderProjects();
+      });
+    });
+
+    renderProjects();
+  </script>
+  <script src="./tooltip.js"></script>
+</body>
+</html>

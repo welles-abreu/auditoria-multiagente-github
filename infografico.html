@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infográfico Interativo — Processo Multiagêntico no GitHub</title>
+  <meta name="description" content="Infográfico interativo explicando etapa por etapa como 10 subagentes em paralelo auditaram, melhoraram e publicaram os 19 projetos do GitHub." />
+  <link rel="canonical" href="https://welles-abreu.github.io/auditoria-multiagente-github/infografico.html" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Infográfico Interativo — Processo Multiagêntico no GitHub" />
+  <meta property="og:description" content="Entenda de forma simples e visual cada etapa do fluxo multiagêntico, os papéis dos subagentes e o comparativo Antes vs. Depois." />
+  <meta property="og:url" content="https://welles-abreu.github.io/auditoria-multiagente-github/infografico.html" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html"
+         data-tip-title="Voltar ao Catálogo"
+         data-tip="Retorna à página inicial com a lista completa dos 19 projetos públicos no GitHub.">
+        <span>Auditoria Multiagêntica • Infográfico</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-pill" href="./index.html"
+           data-tip-title="Início &amp; Projetos"
+           data-tip="Abre a lista pesquisável de todos os 19 repositórios e páginas públicas.">
+          Início &amp; Projetos
+        </a>
+        <a class="nav-pill active" href="./infografico.html"
+           data-tip-title="Infográfico Interativo"
+           data-tip="Você está aqui: explicação visual etapa por etapa do processo e dos subagentes.">
+          Infográfico
+        </a>
+        <a class="nav-pill" href="https://github.com/welles-abreu/auditoria-multiagente-github/blob/main/agents.md"
+           target="_blank" rel="noopener noreferrer"
+           data-tip-title="Arquivo agents.md"
+           data-tip="Abre a documentação técnica da arquitetura multiagêntica no GitHub.">
+          agents.md
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="card">
+      <span class="hero-badge"
+            data-tip-title="Guia Visual Interativo"
+            data-tip="Passe o mouse ou foque com Tab sobre qualquer cartão, botão ou etapa para ler uma explicação objetiva.">
+        Passe o mouse em qualquer elemento para ver a explicação
+      </span>
+      <h1>Como Tudo Foi Feito: Da Auditoria à Publicação no GitHub</h1>
+      <p>
+        Um resumo simples e visual de como o <strong>Agente Coordenador</strong> dividiu o trabalho entre <strong>10 subagentes especializados</strong> (5 na auditoria e 5 na implementação) para melhorar os 19 projetos e suas 17 páginas públicas.
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="19 Repositórios"
+             data-tip="Todos os repositórios públicos de welles-abreu foram auditados, corrigidos e enviados ao GitHub.">
+          <div class="kpi-num">19</div>
+          <div class="kpi-label">Repositórios públicos</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="17 Páginas Web"
+             data-tip="Todas as páginas publicadas no GitHub Pages receberam melhorias de SEO, acessibilidade e segurança.">
+          <div class="kpi-num">17</div>
+          <div class="kpi-label">Páginas GitHub Pages</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="10 Subagentes"
+             data-tip="5 subagentes auditores na Onda 1 + 5 subagentes implementadores na Onda 2, todos rodando em paralelo.">
+          <div class="kpi-num">10</div>
+          <div class="kpi-label">Subagentes em paralelo</div>
+        </div>
+        <div class="kpi-box" tabindex="0"
+             data-tip-title="5 Etapas Claras"
+             data-tip="Fluxo sequencial organizado: Inventário, Auditoria, Plano, Implementação e Publicação.">
+          <div class="kpi-num">5</div>
+          <div class="kpi-label">Etapas do processo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Etapa por Etapa -->
+    <section class="card" aria-labelledby="etapas-title">
+      <h2 id="etapas-title"
+          data-tip-title="Linha do Tempo Interativa"
+          data-tip="Clique em cada botão abaixo para inspecionar o objetivo e as entregas de cada uma das 5 etapas.">
+        1. O Processo Etapa por Etapa
+      </h2>
+
+      <div class="steps-bar" id="stepButtons" role="tablist" aria-label="Etapas do processo">
+        <button type="button" class="step-btn" data-step="0" role="tab" aria-selected="true"
+                data-tip-title="Etapa 1 — Inventário"
+                data-tip="Mapeamento inicial dos 19 repositórios via GitHub CLI e checagem de sincronização local.">
+          <div class="step-kicker">ETAPA 1</div>
+          <div class="step-title">Inventário Inicial</div>
+        </button>
+        <button type="button" class="step-btn" data-step="1" role="tab" aria-selected="false"
+                data-tip-title="Etapa 2 — Auditoria"
+                data-tip="5 subagentes auditores inspecionaram todos os projetos ao mesmo tempo em modo somente leitura.">
+          <div class="step-kicker">ETAPA 2</div>
+          <div class="step-title">Auditoria (5 Agentes)</div>
+        </button>
+        <button type="button" class="step-btn" data-step="2" role="tab" aria-selected="false"
+                data-tip-title="Etapa 3 — Plano"
+                data-tip="Consolidação dos achados críticos em relatório único e cálculo dos hashes SRI de segurança.">
+          <div class="step-kicker">ETAPA 3</div>
+          <div class="step-title">Plano &amp; Prioridades</div>
+        </button>
+        <button type="button" class="step-btn" data-step="3" role="tab" aria-selected="false"
+                data-tip-title="Etapa 4 — Melhorias"
+                data-tip="5 subagentes implementadores aplicaram as correções em paralelo, cada um em seu cluster.">
+          <div class="step-kicker">ETAPA 4</div>
+          <div class="step-title">Melhorias (5 Agentes)</div>
+        </button>
+        <button type="button" class="step-btn" data-step="4" role="tab" aria-selected="false"
+                data-tip-title="Etapa 5 — Publicação"
+                data-tip="Commit, push nos 19 repositórios e atualização de descrições e URLs no GitHub.">
+          <div class="step-kicker">ETAPA 5</div>
+          <div class="step-title">Publicação GitHub</div>
+        </button>
+      </div>
+
+      <div id="stepDetail" class="step-panel"></div>
+    </section>
+
+    <!-- Uso dos Subagentes -->
+    <section class="card" aria-labelledby="subagentes-title">
+      <h2 id="subagentes-title"
+          data-tip-title="Por que usar Subagentes?"
+          data-tip="Dividir um trabalho grande em especialistas paralelos evita perda de contexto, acelera a execução e aumenta a profundidade da revisão.">
+        2. Como Funcionou o Uso dos Subagentes
+      </h2>
+      <p>
+        Em vez de um único agente tentar ler e editar centenas de arquivos sozinho, o trabalho foi dividido por <strong>especialidade e domínio</strong>, separando quem analisa (leitura) de quem corrige (escrita).
+      </p>
+
+      <div class="cols-3">
+        <div class="sub-box" tabindex="0"
+             data-tip-title="Agente Coordenador"
+             data-tip="Orquestra todo o fluxo: lista os repositórios, cria os perfis de subagentes, junta os relatórios, verifica hashes e faz o git push final.">
+          <span class="cluster-tag">Cérebro Central</span>
+          <h3 style="margin-top:0.5rem;">Agente Coordenador</h3>
+          <p style="font-size:0.84rem; margin-bottom:0;">
+            Inventaria os projetos, lança os subagentes em paralelo, consolida o diagnóstico, calcula hashes SHA-384 (SRI) e publica os commits e metadados no GitHub.
+          </p>
+        </div>
+
+        <div class="sub-box" tabindex="0"
+             data-tip-title="Onda 1 — 5 Auditores (Somente Leitura)"
+             data-tip="Rodaram em paralelo sem permissão de edição, garantindo um diagnóstico imparcial de UX, Segurança, Código e Documentação.">
+          <span class="cluster-tag">Onda 1 • Somente Leitura</span>
+          <h3 style="margin-top:0.5rem;">5 Subagentes Auditores</h3>
+          <p style="font-size:0.84rem; margin-bottom:0;">
+            <strong>4 Auditores por Cluster</strong> (Portais, MIDR/Hídricos, Bateria/Pedana, Curadores) + <strong>1 Auditor Transversal</strong> verificando links entre portais e metadados.
+          </p>
+        </div>
+
+        <div class="sub-box" tabindex="0"
+             data-tip-title="Onda 2 — 5 Implementadores (Escrita Isolada)"
+             data-tip="Cada implementador recebeu permissão de escrita apenas nos repositórios do seu grupo, evitando conflitos de arquivos.">
+          <span class="cluster-tag">Onda 2 • Edição Cirúrgica</span>
+          <h3 style="margin-top:0.5rem;">5 Subagentes Implementadores</h3>
+          <p style="font-size:0.84rem; margin-bottom:0;">
+            Aplicaram simultaneamente correções de XSS, LGPD, SRI, acessibilidade (WCAG), SEO, scripts Python, workflows Actions, LICENSE, .gitignore e README.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Antes vs Depois -->
+    <section class="card" aria-labelledby="comparativo-title">
+      <h2 id="comparativo-title"
+          data-tip-title="Impacto Prático"
+          data-tip="Comparação direta entre o estado inicial encontrado pela auditoria e o resultado final publicado no GitHub.">
+        3. Antes vs. Depois nos Projetos
+      </h2>
+      <div class="cols-2">
+        <div class="sub-box" tabindex="0"
+             data-tip-title="Situação Inicial (Antes)"
+             data-tip="Principais lacunas identificadas pelos 5 subagentes auditores antes das correções.">
+          <h3>Antes da Auditoria</h3>
+          <ul style="font-size:0.84rem; color:var(--muted); padding-left:1.1rem; margin:0;">
+            <li><strong>0/19</strong> repositórios com <code>LICENSE</code> e <strong>18/19</strong> sem <code>.gitignore</code>.</li>
+            <li><strong>15/17</strong> páginas sem <code>homepageUrl</code> no GitHub.</li>
+            <li><code>eco-sof-premio-sof</code> retornava 404 na raiz pública.</li>
+            <li>Script dev interno no <code>epic-drum-trainer</code> e riscos de XSS em renderizações dinâmicas.</li>
+            <li>CDNs sem hash SRI e e-mail pessoal hardcoded nos robôs curadores.</li>
+          </ul>
+        </div>
+
+        <div class="sub-box" tabindex="0"
+             data-tip-title="Resultado Publicado (Depois)"
+             data-tip="Todas as melhorias abaixo já estão publicadas nas branches main dos 19 repositórios.">
+          <h3>Depois das Melhorias</h3>
+          <ul style="font-size:0.84rem; color:var(--muted); padding-left:1.1rem; margin:0;">
+            <li><strong>19/19</strong> com <code>LICENSE</code> (MIT), <code>.gitignore</code> e <code>README.md</code>.</li>
+            <li><strong>17/17</strong> páginas com <code>homepageUrl</code> e <strong>19/19</strong> com descrição no GitHub.</li>
+            <li>Redirecionamento raiz no <code>eco-sof-premio-sof</code> e suporte offline relativo.</li>
+            <li>Sanitização HTML, mascaramento LGPD de CPF, hashes SRI e <code>rel="noopener noreferrer"</code>.</li>
+            <li>Portais interligados, foco visível, navegação por teclado, OpenGraph e sitemaps.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div data-tip-title="Voltar ao Catálogo"
+           data-tip="Acesse a página inicial para abrir qualquer um dos 19 repositórios ou páginas públicas.">
+        <a href="./index.html">← Ver lista completa dos 19 projetos</a>
+      </div>
+      <div data-tip-title="Autoria e Licença"
+           data-tip="Documentação publicada por Welles Matias de Abreu sob licença MIT.">
+        Welles Matias de Abreu • Licença MIT (2026)
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const STEPS = [
+      {
+        badge: "Etapa 1 • Descoberta",
+        title: "Inventário dos 19 Repositórios e Páginas Públicas",
+        desc: "O Agente Coordenador consultou a API do GitHub (gh CLI) e verificou os clones locais para mapear todos os repositórios públicos, identificar quais tinham GitHub Pages ativo (17 de 19) e checar se estavam sincronizados com origin/main.",
+        outputs: [
+          "Lista oficial de 19 repositórios públicos organizados em 4 clusters",
+          "Identificação de 15 páginas sem homepageUrl e 6 repositórios sem descrição",
+          "Confirmação de que todos estavam limpos na branch main"
+        ]
+      },
+      {
+        badge: "Etapa 2 • Análise Paralela",
+        title: "Auditoria Multiagêntica sob 4 Perspectivas Técnicas",
+        desc: "5 subagentes auditores especializados (somente leitura) rodaram simultaneamente, avaliando UX/Acessibilidade/SEO, Segurança/LGPD/DevOps, Qualidade de Código/Dados e Documentação/Coerência.",
+        outputs: [
+          "4 relatórios profundos por cluster (A, B, C e D) com arquivos e linhas exatas",
+          "1 matriz transversal comparando todos os 19 repositórios",
+          "Identificação de falhas críticas: 404 na raiz do ECO-SOF, script dev no epic-drum-trainer, XSS e LGPD"
+        ]
+      },
+      {
+        badge: "Etapa 3 • Síntese",
+        title: "Consolidação Crítica e Plano de Ação",
+        desc: "O Coordenador reuniu os 5 relatórios em um diagnóstico único, priorizou as correções (P0 a P3) e calculou os hashes SHA-384 reais do Chart.js para Subresource Integrity (SRI).",
+        outputs: [
+          "Relatório consolidado audit_report.md para rastreabilidade",
+          "Hashes SRI exatos para Chart.js 4.4.4 e 4.4.3",
+          "Divisão de tarefas sem sobreposição para 5 subagentes implementadores"
+        ]
+      },
+      {
+        badge: "Etapa 4 • Execução Paralela",
+        title: "Aplicação das Melhorias nos 19 Projetos",
+        desc: "5 subagentes implementadores aplicaram as correções ao mesmo tempo: segurança (escape HTML, SRI, LGPD), acessibilidade (teclado, ARIA, foco visível), SEO (OpenGraph, canonical, favicon, sitemaps) e governança.",
+        outputs: [
+          "19/19 repositórios padronizados com LICENSE (MIT), .gitignore e README.md",
+          "Correções de XSS, LGPD, links offline, SVG/HTML inválidos e workflows Actions",
+          "Integração de links entre welles-abreu.github.io, Portal GovOrc e Portal Bateria"
+        ]
+      },
+      {
+        badge: "Etapa 5 • Entrega",
+        title: "Validação, Commit, Push e Metadados no GitHub",
+        desc: "O Coordenador executou git add, git commit e git push origin main em todos os 19 repositórios e atualizou as descrições e homepageUrl diretamente no GitHub via gh repo edit.",
+        outputs: [
+          "19/19 pushes concluídos com sucesso para origin/main",
+          "15 homepageUrl configuradas para apontar para o GitHub Pages",
+          "6 descrições adicionadas aos repositórios que estavam sem texto"
+        ]
+      }
+    ];
+
+    const buttons = document.querySelectorAll(".step-btn");
+    const detail = document.getElementById("stepDetail");
+
+    function renderStep(idx) {
+      const s = STEPS[idx];
+      buttons.forEach((b, i) => {
+        b.setAttribute("aria-selected", String(i === idx));
+      });
+
+      detail.replaceChildren();
+      const badge = document.createElement("span");
+      badge.className = "cluster-tag";
+      badge.textContent = s.badge;
+
+      const title = document.createElement("h3");
+      title.style.marginTop = "0.5rem";
+      title.textContent = s.title;
+
+      const desc = document.createElement("p");
+      desc.style.fontSize = "0.88rem";
+      desc.textContent = s.desc;
+
+      const label = document.createElement("div");
+      label.style.fontSize = "0.82rem";
+      label.style.fontWeight = "700";
+      label.style.marginBottom = "0.35rem";
+      label.textContent = "Principais entregas desta etapa:";
+
+      const ul = document.createElement("ul");
+      ul.style.fontSize = "0.84rem";
+      ul.style.paddingLeft = "1.1rem";
+      ul.style.margin = "0";
+      s.outputs.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        li.setAttribute("data-tip-title", "Entrega Verificada");
+        li.setAttribute("data-tip", item);
+        ul.appendChild(li);
+      });
+
+      detail.append(badge, title, desc, label, ul);
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => renderStep(Number(btn.dataset.step)));
+    });
+
+    renderStep(0);
+  </script>
+  <script src="./tooltip.js"></script>
+</body>
+</html>
