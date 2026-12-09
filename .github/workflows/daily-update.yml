@@ -1,0 +1,42 @@
+name: Atualização Diária dos Links do GitHub
+
+on:
+  schedule:
+    - cron: "0 11 * * *" # 08:00 BRT todos os dias
+  workflow_dispatch:
+
+concurrency:
+  group: daily-projects-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync-links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sincronizar lista de projetos públicos via GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+        run: python scripts/update_projects.py
+
+      - name: Commitar e publicar alterações se houver mudança nos links
+        run: |
+          if git diff --quiet data/projects.json; then
+            echo "Sem alterações em data/projects.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/projects.json
+          git commit -m "chore(sync): atualiza catálogo diário de projetos GitHub"
+          git push

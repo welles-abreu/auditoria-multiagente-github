@@ -79,15 +79,15 @@
 
       <div class="kpi-grid">
         <div class="kpi-box" tabindex="0"
-             data-tip-title="19 Repositórios Públicos"
-             data-tip="Total de repositórios públicos auditados, padronizados com LICENSE (MIT), .gitignore, README.md e enviados para origin/main.">
-          <div class="kpi-num">19</div>
+             data-tip-title="Repositórios Públicos"
+             data-tip="Total de repositórios públicos sincronizados diariamente com o GitHub (incluindo inclusões e exclusões automáticas).">
+          <div id="kpiRepos" class="kpi-num">20</div>
           <div class="kpi-label">Repositórios Atualizados</div>
         </div>
         <div class="kpi-box" tabindex="0"
-             data-tip-title="17 Páginas Públicas"
+             data-tip-title="Páginas Públicas"
              data-tip="Projetos com GitHub Pages ativo que receberam melhorias de SEO, OpenGraph, favicon, acessibilidade e segurança.">
-          <div class="kpi-num">17</div>
+          <div id="kpiPages" class="kpi-num">18</div>
           <div class="kpi-label">Páginas GitHub Pages</div>
         </div>
         <div class="kpi-box" tabindex="0"
@@ -105,38 +105,29 @@
       </div>
     </section>
 
-    <!-- Catálogo Completo dos 19 Projetos -->
+    <!-- Catálogo Completo dos Projetos -->
     <section class="card" aria-labelledby="catalogo-title">
-      <h2 id="catalogo-title"
-          data-tip-title="Catálogo Completo"
-          data-tip="Lista oficial de todos os 19 repositórios públicos de welles-abreu, com busca por nome e filtro por área temática.">
-        Todos os 19 Projetos Públicos no GitHub
-      </h2>
-      <p>Use a busca ou os filtros por grupo para encontrar rapidamente qualquer repositório ou abrir sua página pública.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.5rem;">
+        <h2 id="catalogo-title" style="margin-bottom:0;"
+            data-tip-title="Catálogo Completo"
+            data-tip="Lista oficial sincronizada diariamente via GitHub Actions, adicionando novos projetos e removendo os excluídos ou privados.">
+          Todos os Projetos Públicos no GitHub
+        </h2>
+        <span id="lastSyncBadge" class="cluster-tag"
+              data-tip-title="Sincronização Diária Automática"
+              data-tip="Rotina automática no GitHub Actions consulta a API do GitHub todos os dias às 08h (BRT) e atualiza data/projects.json.">
+          Sincronização diária automática
+        </span>
+      </div>
+      <p style="margin-top:0.5rem;">Use a busca ou os filtros por grupo para encontrar rapidamente qualquer repositório ou abrir sua página pública.</p>
 
       <div class="filter-bar">
         <input id="searchInput" class="search-input" type="search"
                placeholder="Buscar projeto por nome ou descrição..."
                aria-label="Buscar projeto por nome ou descrição"
                data-tip-title="Campo de Busca"
-               data-tip="Digite qualquer palavra-chave (ex: MIDR, bateria, SIOP, curador) para filtrar os 19 projetos em tempo real." />
-        <div class="chip-group" role="group" aria-label="Filtrar por cluster">
-          <button type="button" class="chip active" data-cluster="all"
-                  data-tip-title="Mostrar Todos"
-                  data-tip="Exibe todos os 19 repositórios públicos sem filtro de categoria.">Todos (19)</button>
-          <button type="button" class="chip" data-cluster="Portais & GovOrc"
-                  data-tip-title="Cluster A — Portais &amp; GovOrc"
-                  data-tip="Portais centrais, observatório cidadão, ECO-SOF e alterações orçamentárias (5 projetos).">Portais &amp; GovOrc (5)</button>
-          <button type="button" class="chip" data-cluster="MIDR & Hídricos"
-                  data-tip-title="Cluster B — MIDR &amp; Hídricos"
-                  data-tip="Painéis setoriais, recursos hídricos, Operação Carro-Pipa, PLOA 2027 e governança MIDR (6 projetos).">MIDR &amp; Hídricos (6)</button>
-          <button type="button" class="chip" data-cluster="Bateria & Esporte"
-                  data-tip-title="Cluster C — Bateria &amp; Esporte"
-                  data-tip="Portal e treinadores interativos de bateria e portal educativo de Trap Americano (6 projetos).">Bateria &amp; Esporte (6)</button>
-          <button type="button" class="chip" data-cluster="Curadores IA"
-                  data-tip-title="Cluster D — Curadores IA"
-                  data-tip="Robôs automatizados em Python + Gemini + GitHub Actions para curadoria de conteúdo (2 projetos).">Curadores IA (2)</button>
-        </div>
+               data-tip="Digite qualquer palavra-chave (ex: MIDR, bateria, SIOP, curador) para filtrar os projetos em tempo real." />
+        <div id="chipGroup" class="chip-group" role="group" aria-label="Filtrar por cluster"></div>
       </div>
 
       <div id="projectsGrid" class="projects-grid"></div>
@@ -313,7 +304,11 @@
 
     const grid = document.getElementById("projectsGrid");
     const searchInput = document.getElementById("searchInput");
-    const chips = document.querySelectorAll(".chip");
+    const chipGroup = document.getElementById("chipGroup");
+    const kpiRepos = document.getElementById("kpiRepos");
+    const kpiPages = document.getElementById("kpiPages");
+    const lastSyncBadge = document.getElementById("lastSyncBadge");
+    let projectsList = PROJECTS;
     let activeCluster = "all";
 
     function createEl(tag, className, text) {
@@ -323,9 +318,34 @@
       return el;
     }
 
+    function renderChips() {
+      const counts = {};
+      projectsList.forEach(p => {
+        counts[p.cluster] = (counts[p.cluster] || 0) + 1;
+      });
+      const clusters = ["all", ...Object.keys(counts)];
+      chipGroup.replaceChildren();
+
+      clusters.forEach(cl => {
+        const isAll = cl === "all";
+        const count = isAll ? projectsList.length : counts[cl];
+        const btn = createEl("button", "chip" + (activeCluster === cl ? " active" : ""), (isAll ? "Todos" : cl) + " (" + count + ")");
+        btn.type = "button";
+        btn.setAttribute("data-cluster", cl);
+        btn.setAttribute("data-tip-title", isAll ? "Mostrar Todos" : "Cluster: " + cl);
+        btn.setAttribute("data-tip", isAll ? "Exibe todos os repositórios públicos sincronizados." : "Filtra os " + count + " projetos pertencentes ao grupo " + cl + ".");
+        btn.addEventListener("click", () => {
+          activeCluster = cl;
+          renderChips();
+          renderProjects();
+        });
+        chipGroup.appendChild(btn);
+      });
+    }
+
     function renderProjects() {
       const q = searchInput.value.trim().toLowerCase();
-      const filtered = PROJECTS.filter(p => {
+      const filtered = projectsList.filter(p => {
         const matchCluster = activeCluster === "all" || p.cluster === activeCluster;
         const matchQuery = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cluster.toLowerCase().includes(q);
         return matchCluster && matchQuery;
@@ -341,7 +361,7 @@
       filtered.forEach(p => {
         const card = createEl("article", "project-card");
         card.setAttribute("data-tip-title", p.name);
-        card.setAttribute("data-tip", p.tip);
+        card.setAttribute("data-tip", p.tip || p.desc);
 
         const top = createEl("div");
         const tag = createEl("span", "cluster-tag", p.cluster);
@@ -381,16 +401,29 @@
       });
     }
 
-    searchInput.addEventListener("input", renderProjects);
-    chips.forEach(chip => {
-      chip.addEventListener("click", () => {
-        activeCluster = chip.getAttribute("data-cluster");
-        chips.forEach(c => c.classList.toggle("active", c === chip));
-        renderProjects();
-      });
-    });
+    async function loadLiveCatalog() {
+      try {
+        const resp = await fetch("./data/projects.json", { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const data = await resp.json();
+        if (Array.isArray(data.projects) && data.projects.length > 0) {
+          projectsList = data.projects;
+          kpiRepos.textContent = String(data.total_repos || projectsList.length);
+          kpiPages.textContent = String(data.total_pages || projectsList.filter(p => p.pages).length);
+          if (data.updated_at) {
+            const dt = new Date(data.updated_at);
+            lastSyncBadge.textContent = "Atualizado em " + dt.toLocaleDateString("pt-BR");
+          }
+        }
+      } catch (err) {
+        console.warn("Usando catálogo embutido (fallback):", err);
+      }
+      renderChips();
+      renderProjects();
+    }
 
-    renderProjects();
+    searchInput.addEventListener("input", renderProjects);
+    loadLiveCatalog();
   </script>
   <script src="./tooltip.js"></script>
 </body>

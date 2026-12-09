@@ -1,0 +1,168 @@
+{
+  "owner": "welles-abreu",
+  "updated_at": "2026-12-09T10:50:00-03:00",
+  "total_repos": 20,
+  "total_pages": 18,
+  "projects": [
+    {
+      "name": "auditoria-multiagente-github",
+      "cluster": "Portais & GovOrc",
+      "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos projetos GitHub.",
+      "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
+      "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
+      "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
+    },
+    {
+      "name": "welles-abreu.github.io",
+      "cluster": "Portais & GovOrc",
+      "desc": "Página pública profissional e acadêmica de Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa.",
+      "repo": "https://github.com/welles-abreu/welles-abreu.github.io",
+      "pages": "https://welles-abreu.github.io/",
+      "tip": "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
+    },
+    {
+      "name": "portal-governanca-orcamentaria",
+      "cluster": "Portais & GovOrc",
+      "desc": "Portal de Governança Orçamentária com curadoria científica diária automática e catálogo de painéis.",
+      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
+      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
+      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+    },
+    {
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal e relatórios diários.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
+      "name": "eco-sof-premio-sof",
+      "cluster": "Portais & GovOrc",
+      "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
+      "repo": "https://github.com/welles-abreu/eco-sof-premio-sof",
+      "pages": "https://welles-abreu.github.io/eco-sof-premio-sof/",
+      "tip": "Recebeu index.html na raiz para evitar 404 no GitHub Pages, links offline relativos e workflow de CI."
+    },
+    {
+      "name": "00sx_2026_Alteracoes",
+      "cluster": "Portais & GovOrc",
+      "desc": "Painel interativo de alterações orçamentárias (LOA 2026 — SIOP/SIAFI) com busca e ordenação acessível.",
+      "repo": "https://github.com/welles-abreu/00sx_2026_Alteracoes",
+      "pages": "https://welles-abreu.github.io/00sx_2026_Alteracoes/",
+      "tip": "Tabela interativa aprimorada com ordenação por teclado, rótulos ARIA, foco visível e descrição no GitHub."
+    },
+    {
+      "name": "painel-ana-fonte1016",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel e Dados Abertos.",
+      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
+      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
+    },
+    {
+      "name": "painel-cfurh-fonte1066",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel interativo, auditoria de 10 anos, relatório PDF e dados abertos sobre a Fonte 1066 e CFURH.",
+      "repo": "https://github.com/welles-abreu/painel-cfurh-fonte1066",
+      "pages": "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
+      "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
+    },
+    {
+      "name": "painel-irrigacao-midr-2026",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel público do orçamento de Irrigação (Subfunção 607 - LOA 2026 / MIDR) e Art. 42 do ADCT.",
+      "repo": "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
+      "pages": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+      "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
+    },
+    {
+      "name": "operacao-carro-pipa-transicao-hidrica",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Diagnóstico georreferenciado (2016–2026) e plano de transição hídrica para a Operação Carro-Pipa.",
+      "repo": "https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica",
+      "pages": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
+      "tip": "Adicionado escape HTML esc(), liberação de memória URL.revokeObjectURL na exportação CSV e SEO completo."
+    },
+    {
+      "name": "midr-relatorio-setorial-ploa2027",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR).",
+      "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
+      "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
+      "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
+    },
+    {
+      "name": "midr-governanca-apresentacao",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Apresentação interativa para o Comitê de Governança — MIDR / DIORF.",
+      "repo": "https://github.com/welles-abreu/midr-governanca-apresentacao",
+      "pages": "https://welles-abreu.github.io/midr-governanca-apresentacao/",
+      "tip": "Corrigido aria-hidden em modais/drawers, removido user-select: none global e criado README.md."
+    },
+    {
+      "name": "portal-bateria-iniciantes",
+      "cluster": "Bateria & Esporte",
+      "desc": "Portal de aprendizagem para iniciantes em bateria integrado aos treinadores interativos do GitHub.",
+      "repo": "https://github.com/welles-abreu/portal-bateria-iniciantes",
+      "pages": "https://welles-abreu.github.io/portal-bateria-iniciantes/",
+      "tip": "Hub de bateria; recebeu atribuição autoral, link de volta ao portfólio, LGPD, robots.txt e sitemap.xml."
+    },
+    {
+      "name": "epic-drum-trainer",
+      "cluster": "Bateria & Esporte",
+      "desc": "Treinador interativo de bateria com metrônomo, síntese Web Audio e integração com YouTube.",
+      "repo": "https://github.com/welles-abreu/epic-drum-trainer",
+      "pages": "https://welles-abreu.github.io/epic-drum-trainer/",
+      "tip": "Substituído script dev por Tailwind público, corrigido XSS em loadYoutubeVideo() e criado README.md."
+    },
+    {
+      "name": "BateriaRock",
+      "cluster": "Bateria & Esporte",
+      "desc": "Treinador interativo de levadas e grooves de bateria rock com visualização de partitura e áudio.",
+      "repo": "https://github.com/welles-abreu/BateriaRock",
+      "pages": "https://welles-abreu.github.io/BateriaRock/",
+      "tip": "Pads SVG agora são acessíveis via teclado (Enter/Espaço), com bridge i18n seguro e rodapé de retorno."
+    },
+    {
+      "name": "BateriaRudimentos",
+      "cluster": "Bateria & Esporte",
+      "desc": "Guia interativo dos 100 rudimentos de bateria com reprodutor de áudio Web Audio API e BPM.",
+      "repo": "https://github.com/welles-abreu/BateriaRudimentos",
+      "pages": "https://welles-abreu.github.io/BateriaRudimentos/",
+      "tip": "Removido bloqueio de seleção de texto, corrigido bridge i18n e adicionados SEO, favicon e README.md."
+    },
+    {
+      "name": "BateriaViradas",
+      "cluster": "Bateria & Esporte",
+      "desc": "Laboratório interativo de viradas (fills) de bateria com metrônomo visual e sintetizador Web Audio.",
+      "repo": "https://github.com/welles-abreu/BateriaViradas",
+      "pages": "https://welles-abreu.github.io/BateriaViradas/",
+      "tip": "Peças SVG da bateria tornadas navegáveis por teclado com aria-label e ponte i18n sanitizada."
+    },
+    {
+      "name": "pedana-brasil-trap-americano",
+      "cluster": "Bateria & Esporte",
+      "desc": "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes e conformidade LGPD.",
+      "repo": "https://github.com/welles-abreu/pedana-brasil-trap-americano",
+      "pages": "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
+      "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
+    },
+    {
+      "name": "3-curador-resumos-semanais-especificos",
+      "cluster": "Curadores IA",
+      "desc": "Agente automatizado (Python + Gemini + GitHub Actions) para curadoria semanal e publicação no LinkedIn.",
+      "repo": "https://github.com/welles-abreu/3-curador-resumos-semanais-especificos",
+      "pages": null,
+      "tip": "Bot sem página web; corrigida divergência de nomes de histórico, e-mail movido para Secrets e logging estruturado."
+    },
+    {
+      "name": "4-curador-govorc-organizacao-public",
+      "cluster": "Curadores IA",
+      "desc": "Curador automatizado multiagente (Python + Gemini + Pydantic) sobre governança e organização.",
+      "repo": "https://github.com/welles-abreu/4-curador-govorc-organizacao-public",
+      "pages": null,
+      "tip": "Bot sem página web; removida tag placeholder SEU_LINK_AQUI, e-mail movido para Secrets e try/except adicionado."
+    }
+  ]
+}
