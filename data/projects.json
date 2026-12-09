@@ -111,7 +111,7 @@
     {
       "name": "eco-sof-premio-sof",
       "cluster": "Portais & GovOrc",
-      "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD para o Premio SOF",
+      "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
       "repo": "https://github.com/welles-abreu/eco-sof-premio-sof",
       "pages": "https://welles-abreu.github.io/eco-sof-premio-sof/",
       "tip": "Recebeu index.html na raiz para evitar 404 no GitHub Pages, links offline relativos e workflow de CI."
