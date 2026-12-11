@@ -1,16 +1,48 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-09T10:51:12-03:00",
+  "updated_at": "2026-12-11T01:11:52-03:00",
   "total_repos": 20,
   "total_pages": 18,
   "projects": [
     {
-      "name": "auditoria-multiagente-github",
+      "name": "portal-governanca-orcamentaria",
       "cluster": "Portais & GovOrc",
-      "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos 19 projetos GitHub.",
-      "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
-      "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
-      "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
+      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
+      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
+      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
+      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+    },
+    {
+      "name": "painel-ana-fonte1016",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
+      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
+      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
+    },
+    {
+      "name": "painel-cfurh-fonte1066",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel interativo, auditoria de 10 anos, relatório PDF, vídeo tutorial e dados abertos sobre a Fonte 1066 e a CFURH no Orçamento Federal.",
+      "repo": "https://github.com/welles-abreu/painel-cfurh-fonte1066",
+      "pages": "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
+      "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
+    },
+    {
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
+      "name": "painel-irrigacao-midr-2026",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel publico do orcamento de Irrigacao (Subfuncao 607 - LOA 2026 / MIDR) e verificacao do Art. 42 do ADCT.",
+      "repo": "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
+      "pages": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+      "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
     },
     {
       "name": "welles-abreu.github.io",
@@ -21,12 +53,20 @@
       "tip": "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
     },
     {
-      "name": "portal-governanca-orcamentaria",
+      "name": "auditoria-multiagente-github",
       "cluster": "Portais & GovOrc",
-      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
-      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
-      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
-      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+      "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos 19 projetos GitHub.",
+      "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
+      "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
+      "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
+    },
+    {
+      "name": "eco-sof-premio-sof",
+      "cluster": "Portais & GovOrc",
+      "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
+      "repo": "https://github.com/welles-abreu/eco-sof-premio-sof",
+      "pages": "https://welles-abreu.github.io/eco-sof-premio-sof/",
+      "tip": "Recebeu index.html na raiz para evitar 404 no GitHub Pages, links offline relativos e workflow de CI."
     },
     {
       "name": "portal-bateria-iniciantes",
@@ -45,44 +85,12 @@
       "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
     },
     {
-      "name": "painel-irrigacao-midr-2026",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Painel publico do orcamento de Irrigacao (Subfuncao 607 - LOA 2026 / MIDR) e verificacao do Art. 42 do ADCT.",
-      "repo": "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
-      "pages": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
-      "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
-    },
-    {
-      "name": "painel-cfurh-fonte1066",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Painel interativo, auditoria de 10 anos, relatório PDF, vídeo tutorial e dados abertos sobre a Fonte 1066 e a CFURH no Orçamento Federal.",
-      "repo": "https://github.com/welles-abreu/painel-cfurh-fonte1066",
-      "pages": "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
-      "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
-    },
-    {
-      "name": "painel-ana-fonte1016",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
-      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
-      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
-      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
-    },
-    {
       "name": "operacao-carro-pipa-transicao-hidrica",
       "cluster": "MIDR & Hídricos",
       "desc": "Diagnóstico georreferenciado (2016-2026) e plano de transição hídrica para redução de custos da Operação Carro-Pipa — Apresentação, Programa Interativo em HTML e Dados Oficiais em CSV.",
       "repo": "https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica",
       "pages": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
       "tip": "Adicionado escape HTML esc(), liberação de memória URL.revokeObjectURL na exportação CSV e SEO completo."
-    },
-    {
-      "name": "observatorio-orcamento-cidadao",
-      "cluster": "Portais & GovOrc",
-      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
-      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
-      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
-      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
     },
     {
       "name": "midr-relatorio-setorial-ploa2027",
@@ -107,14 +115,6 @@
       "repo": "https://github.com/welles-abreu/epic-drum-trainer",
       "pages": "https://welles-abreu.github.io/epic-drum-trainer/",
       "tip": "Substituído script dev por Tailwind público, corrigido XSS em loadYoutubeVideo() e criado README.md."
-    },
-    {
-      "name": "eco-sof-premio-sof",
-      "cluster": "Portais & GovOrc",
-      "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
-      "repo": "https://github.com/welles-abreu/eco-sof-premio-sof",
-      "pages": "https://welles-abreu.github.io/eco-sof-premio-sof/",
-      "tip": "Recebeu index.html na raiz para evitar 404 no GitHub Pages, links offline relativos e workflow de CI."
     },
     {
       "name": "BateriaViradas",
