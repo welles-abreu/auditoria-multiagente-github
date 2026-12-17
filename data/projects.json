@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-12T00:58:21-03:00",
+  "updated_at": "2026-12-17T14:06:35-03:00",
   "total_repos": 20,
   "total_pages": 18,
   "projects": [
@@ -11,6 +11,14 @@
       "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
       "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
       "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+    },
+    {
+      "name": "painel-ana-fonte1016",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
+      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
+      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "painel-cfurh-fonte1066",
@@ -43,14 +51,6 @@
       "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
       "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
       "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
-    },
-    {
-      "name": "painel-ana-fonte1016",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
-      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
-      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
-      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "welles-abreu.github.io",
