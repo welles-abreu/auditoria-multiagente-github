@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-17T14:06:35-03:00",
+  "updated_at": "2026-12-18T13:37:46-03:00",
   "total_repos": 20,
   "total_pages": 18,
   "projects": [
@@ -35,6 +35,14 @@
       "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
       "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
+      "name": "midr-relatorio-setorial-ploa2027",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR)",
+      "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
+      "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
+      "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
     },
     {
       "name": "painel-irrigacao-midr-2026",
@@ -91,14 +99,6 @@
       "repo": "https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica",
       "pages": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
       "tip": "Adicionado escape HTML esc(), liberação de memória URL.revokeObjectURL na exportação CSV e SEO completo."
-    },
-    {
-      "name": "midr-relatorio-setorial-ploa2027",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR)",
-      "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
-      "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
-      "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
     },
     {
       "name": "midr-governanca-apresentacao",
