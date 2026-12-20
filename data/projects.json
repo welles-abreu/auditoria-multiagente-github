@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-19T12:42:05-03:00",
+  "updated_at": "2026-12-20T12:57:42-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
@@ -13,14 +13,6 @@
       "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
     },
     {
-      "name": "observatorio-orcamento-cidadao",
-      "cluster": "Portais & GovOrc",
-      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
-      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
-      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
-      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
-    },
-    {
       "name": "painel-cfurh-fonte1066",
       "cluster": "MIDR & Hídricos",
       "desc": "Painel interativo, auditoria de 10 anos, relatório PDF, vídeo tutorial e dados abertos sobre a Fonte 1066 e a CFURH no Orçamento Federal.",
@@ -29,20 +21,12 @@
       "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
     },
     {
-      "name": "expedicao-serra-da-capivara-2026",
-      "cluster": "Outros Projetos",
-      "desc": "Repositório público expedicao-serra-da-capivara-2026 de welles-abreu.",
-      "repo": "https://github.com/welles-abreu/expedicao-serra-da-capivara-2026",
-      "pages": "https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/",
-      "tip": "Projeto público (Outros Projetos) com página publicada no GitHub Pages."
-    },
-    {
-      "name": "midr-relatorio-setorial-ploa2027",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR)",
-      "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
-      "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
-      "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
     },
     {
       "name": "painel-irrigacao-midr-2026",
@@ -59,6 +43,22 @@
       "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
       "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
       "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
+    },
+    {
+      "name": "expedicao-serra-da-capivara-2026",
+      "cluster": "Outros Projetos",
+      "desc": "Repositório público expedicao-serra-da-capivara-2026 de welles-abreu.",
+      "repo": "https://github.com/welles-abreu/expedicao-serra-da-capivara-2026",
+      "pages": "https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/",
+      "tip": "Projeto público (Outros Projetos) com página publicada no GitHub Pages."
+    },
+    {
+      "name": "midr-relatorio-setorial-ploa2027",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel interativo, base consolidada e infográfico multiagente do Relatório Setorial PLOA 2027 (MIDR)",
+      "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
+      "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
+      "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
     },
     {
       "name": "painel-ana-fonte1016",
