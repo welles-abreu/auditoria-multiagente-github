@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-20T12:57:42-03:00",
+  "updated_at": "2026-12-21T17:04:55-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
@@ -13,6 +13,14 @@
       "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
     },
     {
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
       "name": "painel-cfurh-fonte1066",
       "cluster": "MIDR & Hídricos",
       "desc": "Painel interativo, auditoria de 10 anos, relatório PDF, vídeo tutorial e dados abertos sobre a Fonte 1066 e a CFURH no Orçamento Federal.",
@@ -21,12 +29,20 @@
       "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
     },
     {
-      "name": "observatorio-orcamento-cidadao",
+      "name": "00sx_2026_Alteracoes",
       "cluster": "Portais & GovOrc",
-      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
-      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
-      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
-      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+      "desc": "Painel interativo de alterações orçamentárias (LOA 2026 — SIOP/SIAFI) com busca e ordenação acessível.",
+      "repo": "https://github.com/welles-abreu/00sx_2026_Alteracoes",
+      "pages": "https://welles-abreu.github.io/00sx_2026_Alteracoes/",
+      "tip": "Tabela interativa aprimorada com ordenação por teclado, rótulos ARIA, foco visível e descrição no GitHub."
+    },
+    {
+      "name": "painel-ana-fonte1016",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
+      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
+      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "painel-irrigacao-midr-2026",
@@ -59,14 +75,6 @@
       "repo": "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027",
       "pages": "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
       "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
-    },
-    {
-      "name": "painel-ana-fonte1016",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
-      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
-      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
-      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "welles-abreu.github.io",
@@ -163,14 +171,6 @@
       "repo": "https://github.com/welles-abreu/3-curador-resumos-semanais-especificos",
       "pages": null,
       "tip": "Bot sem página web; corrigida divergência de nomes de histórico, e-mail movido para Secrets e logging estruturado."
-    },
-    {
-      "name": "00sx_2026_Alteracoes",
-      "cluster": "Portais & GovOrc",
-      "desc": "Painel interativo de alterações orçamentárias (LOA 2026 — SIOP/SIAFI) com busca e ordenação acessível.",
-      "repo": "https://github.com/welles-abreu/00sx_2026_Alteracoes",
-      "pages": "https://welles-abreu.github.io/00sx_2026_Alteracoes/",
-      "tip": "Tabela interativa aprimorada com ordenação por teclado, rótulos ARIA, foco visível e descrição no GitHub."
     }
   ]
 }
