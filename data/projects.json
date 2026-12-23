@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-22T14:51:51-03:00",
+  "updated_at": "2026-12-23T14:45:42-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
@@ -11,14 +11,6 @@
       "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
       "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
       "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
-    },
-    {
-      "name": "painel-ana-fonte1016",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
-      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
-      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
-      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "painel-cfurh-fonte1066",
@@ -45,12 +37,36 @@
       "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
     },
     {
+      "name": "welles-abreu.github.io",
+      "cluster": "Portais & GovOrc",
+      "desc": "Página pública profissional e acadêmica de Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa",
+      "repo": "https://github.com/welles-abreu/welles-abreu.github.io",
+      "pages": "https://welles-abreu.github.io/",
+      "tip": "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
+    },
+    {
+      "name": "pedana-brasil-trap-americano",
+      "cluster": "Bateria & Esporte",
+      "desc": "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes gamificados, relatórios CAC/PF e LGPD.",
+      "repo": "https://github.com/welles-abreu/pedana-brasil-trap-americano",
+      "pages": "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
+      "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
+    },
+    {
       "name": "auditoria-multiagente-github",
       "cluster": "Portais & GovOrc",
       "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos 19 projetos GitHub.",
       "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
       "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
       "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
+    },
+    {
+      "name": "painel-ana-fonte1016",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Observatório da Fonte 1016 & Cobrança pelo Uso da Água / ANA (2017–2026) — Painel Interativo, Auditoria, Relatório PDF e Dados Abertos",
+      "repo": "https://github.com/welles-abreu/painel-ana-fonte1016",
+      "pages": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "tip": "Corrigidas linhas HTML do fallback estático, adicionado SRI no Chart.js e tratamento visível de erros."
     },
     {
       "name": "00sx_2026_Alteracoes",
@@ -77,14 +93,6 @@
       "tip": "Adicionado hash SRI no Chart.js, aria-expanded nos botões de detalhamento e SEO nas 3 páginas HTML."
     },
     {
-      "name": "welles-abreu.github.io",
-      "cluster": "Portais & GovOrc",
-      "desc": "Página pública profissional e acadêmica de Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa",
-      "repo": "https://github.com/welles-abreu/welles-abreu.github.io",
-      "pages": "https://welles-abreu.github.io/",
-      "tip": "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
-    },
-    {
       "name": "eco-sof-premio-sof",
       "cluster": "Portais & GovOrc",
       "desc": "ECO-SOF: Arquitetura multiagentes com dados abertos (SIOP + Compras.gov.br) e conformidade LGPD.",
@@ -99,14 +107,6 @@
       "repo": "https://github.com/welles-abreu/portal-bateria-iniciantes",
       "pages": "https://welles-abreu.github.io/portal-bateria-iniciantes/",
       "tip": "Hub de bateria; recebeu atribuição autoral, link de volta ao portfólio, LGPD, robots.txt e sitemap.xml."
-    },
-    {
-      "name": "pedana-brasil-trap-americano",
-      "cluster": "Bateria & Esporte",
-      "desc": "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes gamificados, relatórios CAC/PF e LGPD.",
-      "repo": "https://github.com/welles-abreu/pedana-brasil-trap-americano",
-      "pages": "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
-      "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
     },
     {
       "name": "operacao-carro-pipa-transicao-hidrica",
