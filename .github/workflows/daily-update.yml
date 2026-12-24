@@ -2,7 +2,7 @@ name: Atualização Diária dos Links do GitHub
 
 on:
   schedule:
-    - cron: "0 11 * * *" # 08:00 BRT todos os dias
+    - cron: "21 12 * * *" # 09:21 BRT (12:21 UTC) todos os dias
   workflow_dispatch:
 
 concurrency:
