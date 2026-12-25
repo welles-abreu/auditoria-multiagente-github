@@ -1,32 +1,16 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-24T11:54:25-03:00",
+  "updated_at": "2026-12-25T15:44:44-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
     {
-      "name": "portal-governanca-orcamentaria",
-      "cluster": "Portais & GovOrc",
-      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
-      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
-      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
-      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
-    },
-    {
-      "name": "auditoria-multiagente-github",
-      "cluster": "Portais & GovOrc",
-      "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos 19 projetos GitHub.",
-      "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
-      "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
-      "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
-    },
-    {
-      "name": "observatorio-orcamento-cidadao",
-      "cluster": "Portais & GovOrc",
-      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
-      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
-      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
-      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+      "name": "painel-irrigacao-midr-2026",
+      "cluster": "MIDR & Hídricos",
+      "desc": "Painel publico do orcamento de Irrigacao (Subfuncao 607 - LOA 2026 / MIDR) e verificacao do Art. 42 do ADCT.",
+      "repo": "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
+      "pages": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+      "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
     },
     {
       "name": "painel-ana-fonte1016",
@@ -45,12 +29,28 @@
       "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
     },
     {
-      "name": "painel-irrigacao-midr-2026",
-      "cluster": "MIDR & Hídricos",
-      "desc": "Painel publico do orcamento de Irrigacao (Subfuncao 607 - LOA 2026 / MIDR) e verificacao do Art. 42 do ADCT.",
-      "repo": "https://github.com/welles-abreu/painel-irrigacao-midr-2026",
-      "pages": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
-      "tip": "Recebeu metadados SEO/OpenGraph, favicon, estados aria-pressed nos seletores e foco visível."
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
+      "name": "portal-governanca-orcamentaria",
+      "cluster": "Portais & GovOrc",
+      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
+      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
+      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
+      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+    },
+    {
+      "name": "auditoria-multiagente-github",
+      "cluster": "Portais & GovOrc",
+      "desc": "Portal público, infográfico interativo e documentação multiagente (agents.md) da auditoria dos 19 projetos GitHub.",
+      "repo": "https://github.com/welles-abreu/auditoria-multiagente-github",
+      "pages": "https://welles-abreu.github.io/auditoria-multiagente-github/",
+      "tip": "Este portal consolidador com atualização diária automática dos links de todos os repositórios públicos."
     },
     {
       "name": "eco-sof-premio-sof",
