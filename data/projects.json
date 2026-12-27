@@ -1,6 +1,6 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-26T14:42:00-03:00",
+  "updated_at": "2026-12-27T15:05:37-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
@@ -21,20 +21,20 @@
       "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
     },
     {
-      "name": "portal-governanca-orcamentaria",
-      "cluster": "Portais & GovOrc",
-      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
-      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
-      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
-      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
-    },
-    {
       "name": "observatorio-orcamento-cidadao",
       "cluster": "Portais & GovOrc",
       "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
       "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
       "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
+    },
+    {
+      "name": "portal-governanca-orcamentaria",
+      "cluster": "Portais & GovOrc",
+      "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
+      "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
+      "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
+      "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
     },
     {
       "name": "auditoria-multiagente-github",
