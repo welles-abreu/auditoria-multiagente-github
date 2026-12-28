@@ -1,9 +1,17 @@
 {
   "owner": "welles-abreu",
-  "updated_at": "2026-12-27T15:05:37-03:00",
+  "updated_at": "2026-12-28T19:30:54-03:00",
   "total_repos": 21,
   "total_pages": 19,
   "projects": [
+    {
+      "name": "pedana-brasil-trap-americano",
+      "cluster": "Bateria & Esporte",
+      "desc": "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes gamificados, relatórios CAC/PF e LGPD.",
+      "repo": "https://github.com/welles-abreu/pedana-brasil-trap-americano",
+      "pages": "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
+      "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
+    },
     {
       "name": "painel-irrigacao-midr-2026",
       "cluster": "MIDR & Hídricos",
@@ -21,20 +29,20 @@
       "tip": "Adicionado marcador SVG #arrow, requirements.txt, SRI no Chart.js e fechamento seguro de arquivo em Python."
     },
     {
-      "name": "observatorio-orcamento-cidadao",
-      "cluster": "Portais & GovOrc",
-      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
-      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
-      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
-      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
-    },
-    {
       "name": "portal-governanca-orcamentaria",
       "cluster": "Portais & GovOrc",
       "desc": "Portal de Governança Orçamentária — Welles Matias de Abreu",
       "repo": "https://github.com/welles-abreu/portal-governanca-orcamentaria",
       "pages": "https://welles-abreu.github.io/portal-governanca-orcamentaria/",
       "tip": "Hub temático de orçamento público; teve sanitização XSS corrigida e recebeu os painéis MIDR faltantes."
+    },
+    {
+      "name": "observatorio-orcamento-cidadao",
+      "cluster": "Portais & GovOrc",
+      "desc": "Observatório Orçamentário Cidadão: transparência federal, estadual e municipal, análises cruzadas e relatórios diários automáticos.",
+      "repo": "https://github.com/welles-abreu/observatorio-orcamento-cidadao",
+      "pages": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "tip": "Painel automatizado via GitHub Actions; recebeu hash SRI no Chart.js, mascaramento LGPD de CPF e banner de erro."
     },
     {
       "name": "auditoria-multiagente-github",
@@ -67,14 +75,6 @@
       "repo": "https://github.com/welles-abreu/welles-abreu.github.io",
       "pages": "https://welles-abreu.github.io/",
       "tip": "Portal principal que centraliza biografia, publicações acadêmicas e links para os portais temáticos."
-    },
-    {
-      "name": "pedana-brasil-trap-americano",
-      "cluster": "Bateria & Esporte",
-      "desc": "Portal educativo de Trap Americano (50, 100, 200 e Double) com 10 módulos, quizzes gamificados, relatórios CAC/PF e LGPD.",
-      "repo": "https://github.com/welles-abreu/pedana-brasil-trap-americano",
-      "pages": "https://welles-abreu.github.io/pedana-brasil-trap-americano/",
-      "tip": "Padronizado rel=noopener noreferrer em todas as páginas, adicionados OpenGraph, canonical, favicon e skip-link."
     },
     {
       "name": "00sx_2026_Alteracoes",
